@@ -1,0 +1,140 @@
+---
+import BaseLayout from "@/layouts/Base";
+---
+
+<BaseLayout title="Certifications">
+	<section class="mb-8">
+		<h1 class="title">Certifications Professionnelles</h1>
+	</section>
+
+	<!-- Section Certifications Professionnelles -->
+	<section class="space-y-8">
+		<!-- Google Cloud Professional Cloud Architect -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-2xl font-semibold mb-2">Google Cloud Professional Cloud Architect</h3>
+				<div class="text-lg text-accent mb-2">Google Cloud</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					ID certification : 109327 | Mai 2025 - Mai 2027
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Domaines d'étude principaux :</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Conception et planification d'architecture de solutions cloud</li>
+					<li>Gestion et provisionnement d'infrastructure cloud</li>
+					<li>Conception pour la sécurité et la conformité</li>
+					<li>Analyse et optimisation des processus techniques et business</li>
+					<li>Gestion des implémentations d'architecture cloud</li>
+					<li>Assurance de la fiabilité des solutions et opérations</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Compétences pertinentes :</h4>
+				<div class="flex flex-wrap gap-2">
+					{["Architecture GCP", "Sécurité", "Réseau", "Data Engineering", "Optimisation Coûts", "Conception Infrastructure", "Migration Cloud", "DevOps"].map((skill) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- Certification Kubernetes -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2">Certified Kubernetes Administrator (CKA)</h3>
+				<div class="text-lg text-accent mb-2">Cloud Native Computing Foundation</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					ID certification : LF-2v64fmq0gy | Mars 2024
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Domaines d'étude principaux :</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Architecture et installation de clusters Kubernetes</li>
+					<li>Charges de travail et ordonnancement</li>
+					<li>Services et réseau</li>
+					<li>Gestion du stockage</li>
+					<li>Dépannage et maintenance</li>
+					<li>Bonnes pratiques de sécurité</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Compétences pertinentes :</h4>
+				<div class="flex flex-wrap gap-2">
+					{["Kubernetes", "Orchestration Conteneurs", "Gestion Cluster", "Ordonnancement Pods", "Politiques Réseau", "Stockage", "Sécurité", "Dépannage"].map((skill) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- HashiCorp Terraform Certification -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2">HashiCorp Certified: Terraform Associate (003)</h3>
+				<div class="text-lg text-accent mb-2">HashiCorp</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					Août 2023 - Août 2025
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Domaines d'étude principaux :</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Compréhension des concepts Infrastructure as Code (IaC)</li>
+					<li>Compréhension de l'objectif et des capacités de Terraform</li>
+					<li>Compréhension des bases et du workflow Terraform</li>
+					<li>Utilisation de Terraform en dehors du workflow principal</li>
+					<li>Interaction avec les modules Terraform</li>
+					<li>Navigation dans le workflow et la gestion d'état Terraform</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Compétences pertinentes :</h4>
+				<div class="flex flex-wrap gap-2">
+					{["Terraform", "Infrastructure as Code", "HCL", "Gestion État", "Modules", "Providers", "Gestion Ressources", "Automatisation Cloud"].map((skill) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- Google Cloud Certified Cloud Engineer (Expiré) -->
+		<article class="border-l-4 border-gray-300 dark:border-gray-600 pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2 text-gray-600 dark:text-gray-400">Google Cloud Certified Cloud Engineer</h3>
+				<div class="text-lg text-gray-500 dark:text-gray-400 mb-2">Google Cloud</div>
+				<div class="text-sm text-gray-500 dark:text-gray-400 mb-4">
+					ID certification : 56930 | Juin 2022 - Juin 2025 (Expiré)
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2 text-gray-600 dark:text-gray-400">Domaines d'étude principaux :</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm text-gray-600 dark:text-gray-400">
+					<li>Configuration d'environnements de solutions cloud</li>
+					<li>Planification et configuration de solutions cloud</li>
+					<li>Déploiement et implémentation de solutions cloud</li>
+					<li>Assurance du fonctionnement réussi des solutions cloud</li>
+					<li>Configuration de l'accès et de la sécurité</li>
+					<li>Opérations de monitoring et de logging</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2 text-gray-600 dark:text-gray-400">Compétences pertinentes :</h4>
+				<div class="flex flex-wrap gap-2">
+					{["Services GCP", "Compute Engine", "Cloud Storage", "Réseaux VPC", "IAM", "Monitoring", "Logging", "Opérations Cloud"].map((skill) => (
+						<span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 text-xs rounded text-gray-600 dark:text-gray-400">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+	</section>
+</BaseLayout>

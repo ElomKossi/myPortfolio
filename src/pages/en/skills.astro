@@ -1,0 +1,77 @@
+---
+import BaseLayout from "@/layouts/Base";
+---
+
+<BaseLayout title="Skills">
+	<section class="mb-8">
+		<h1 class="title">Skills</h1>
+	</section>
+
+	<div class="space-y-8">
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h2 class="text-xl font-semibold mb-2">Languages</h2>
+			</header>
+			<div class="flex flex-wrap gap-2">
+				{["Python", "JavaScript", "Go", "Shell"].map((skill) => (
+					<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+				))}
+			</div>
+		</article>
+
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h2 class="text-xl font-semibold mb-2">Cloud Provider</h2>
+			</header>
+			<div class="flex flex-wrap gap-2">
+				{["GCP", "AWS"].map((skill) => (
+					<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+				))}
+			</div>
+		</article>
+
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h2 class="text-xl font-semibold mb-2">Infrastructure as Code</h2>
+			</header>
+			<div class="flex flex-wrap gap-2">
+				{["Terraform", "Ansible", "Packer", "Helm"].map((skill) => (
+					<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+				))}
+			</div>
+		</article>
+
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h2 class="text-xl font-semibold mb-2">CI/CD Tools</h2>
+			</header>
+			<div class="flex flex-wrap gap-2">
+				{["GitLab CI", "Jenkins", "Argo CD", "Cloud Build"].map((skill) => (
+					<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+				))}
+			</div>
+		</article>
+
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h2 class="text-xl font-semibold mb-2">Containers & Orchestration</h2>
+			</header>
+			<div class="flex flex-wrap gap-2">
+				{["Docker", "Cloud Run", "Kubernetes", "GKE", "AKS", "Istio"].map((skill) => (
+					<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+				))}
+			</div>
+		</article>
+
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h2 class="text-xl font-semibold mb-2">Data Engineering</h2>
+			</header>
+			<div class="flex flex-wrap gap-2">
+				{["BigQuery", "BigTable", "DataFlow", "DataProc", "Apache Kafka", "Cloud Composer"].map((skill) => (
+					<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+				))}
+			</div>
+		</article>
+	</div>
+</BaseLayout>

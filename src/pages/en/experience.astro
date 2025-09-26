@@ -1,0 +1,157 @@
+---
+import BaseLayout from "@/layouts/Base";
+---
+
+<BaseLayout title="Experience">
+	<section class="mb-8">
+		<h1 class="title">Professional Experience</h1>
+	</section>
+
+	<section class="space-y-12">
+		<!-- Current Position -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h2 class="text-2xl font-bold mb-2">Software Engineer</h2>
+				<div class="text-lg text-accent mb-1">EDF (CBTW)</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-2">May 2024 - Present | Paris</div>
+			</header>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Key Responsibilities:</h3>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Creation of metrics and alerts to monitor the Landing Zone</li>
+					<li>Implementation of Apache IceBerg on GCP</li>
+					<li>Implementation of a solution enabling access to data on GCP via Power BI Online</li>
+					<li>Setting up resource monitoring with Dynatrace</li>
+					<li>Implementation of an OS Image Factory</li>
+					<li>Security studies on GCP products and services</li>
+					<li>Support for other teams</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Technologies Used:</h3>
+				<div class="flex flex-wrap gap-2">
+					{["GCP", "Terraform", "Kubernetes", "Packer", "GitLab CI", "Dynatrace", "Shell", "Python"].map((tech) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{tech}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<article class="border-l-4 border-gray-300 dark:border-gray-600 pl-6">
+			<header class="mb-4">
+				<h2 class="text-2xl font-bold mb-2">Software Engineer</h2>
+				<div class="text-lg text-gray-600 dark:text-gray-300 mb-1">CBTW</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-2">Jan. 2024 - June 2024 | Paris</div>
+			</header>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Project: RAG Implementation</h3>
+				<h3 class="text-lg font-semibold mb-2">Key Responsibilities:</h3>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Technology watch and evaluation of emerging AI technologies</li>
+					<li>Function development using various LLMs (OpenAI, Mistral)</li>
+					<li>Implementation of Retrieval-Augmented Generation systems</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Technologies Used:</h3>
+				<div class="flex flex-wrap gap-2">
+					{["GCP (Vertex AI)", "LangChain", "LlamaIndex", "Qdrant", "Pinecone", "GitLab CI", "Python"].map((tech) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{tech}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- Previous Position -->
+		<article class="border-l-4 border-gray-300 dark:border-gray-600 pl-6">
+			<header class="mb-4">
+				<h2 class="text-2xl font-bold mb-2">Software Engineer</h2>
+				<div class="text-lg text-gray-600 dark:text-gray-300 mb-1">Orange Caraïbe (Atos)</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-2">Oct. 2022 - Sept. 2023 | Bezons</div>
+			</header>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Key Responsibilities:</h3>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Migration of the entire OCA environment from on premise to GCP and VSphere</li>
+					<li>Automating of various resources creation with Terraform (Project, Networking, IAM)</li>
+					<li>Application deployment automation with Ansible</li>
+					<li>OS image creation with Packer</li>
+					<li>CI/CD pipeline design and migrating Jenkins pipelines to GitLab CI</li>
+					<li>Support for other teams</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Technologies Used:</h3>
+				<div class="flex flex-wrap gap-2">
+					{["GCP", "VSphere", "Terraform", "Ansible", "GitLab CI", "Jenkins", "Packer", "Shell", "Python"].map((tech) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{tech}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<article class="border-l-4 border-gray-300 dark:border-gray-600 pl-6">
+			<header class="mb-4">
+				<h2 class="text-2xl font-bold mb-2">Software Engineer</h2>
+				<div class="text-lg text-gray-600 dark:text-gray-300 mb-1">Atos</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-2">May 2022 - Sept. 2022 | Bezons</div>
+			</header>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Project: MLOps on Google Cloud</h3>
+				<h3 class="text-lg font-semibold mb-2">Key Responsibilities:</h3>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Technology watch and gathering of requirements from data scientists</li>
+					<li>Definition and implementation of the architecture (including definition of the various services)</li>
+					<li>Implementation of CI/CD pipelines</li>
+					<li>Containerisation and orchestration of the various applications developed by the data scientists</li>
+					<li>Introduction to DevOps practices for data scientists</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Technologies Used:</h3>
+				<div class="flex flex-wrap gap-2">
+					{["GCP (GKE, Vertex AI)", "Terraform", "Docker", "Kubernetes", "GitLab CI", "Python"].map((tech) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{tech}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<article class="border-l-4 border-gray-300 dark:border-gray-600 pl-6">
+
+    		<header class="mb-4">
+    			<h2 class="text-2xl font-bold mb-2">Software Engineer</h2>
+    			<div class="text-lg text-gray-600 dark:text-gray-300 mb-1">Atos</div>
+    			<div class="text-sm text-gray-600 dark:text-gray-300 mb-2">Feb. 2022 - May 2022 | Bezons</div>
+    		</header>
+
+			<div class="mb-4">
+			<h3 class="text-lg font-semibold mb-2">Project: FinOps on Google Cloud</h3>
+				<h3 class="text-lg font-semibold mb-2">Key Responsibilities:</h3>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Gathering requirements</li>
+					<li>Implementation of various services (Cloud Source Repositories, Cloud Storage, Cloud Build, Cloud Scheduler, Cloud Function, etc.)</li>
+					<li>Creation of monitoring functions for the various Google Cloud services (orphan disks, label and tag compliance, etc.)</li>
+					<li>Set up problem tracking dashboard (Google Data Studio)</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h3 class="text-lg font-semibold mb-2">Technologies Used:</h3>
+				<div class="flex flex-wrap gap-2">
+					{["GCP", "Terraform", "Python", "Go"].map((tech) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{tech}</span>
+					))}
+				</div>
+			</div>
+		</article>
+	</section>
+</BaseLayout>

@@ -1,0 +1,77 @@
+---
+import BaseLayout from "@/layouts/Base";
+---
+
+<BaseLayout title="Éducation">
+	<section class="mb-8">
+		<h1 class="title">Éducation</h1>
+	</section>
+
+	<!-- Section Formation -->
+	<section class="space-y-8">
+		<!-- Master -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-2xl font-semibold mb-2">Master en Informatique</h3>
+				<div class="text-lg text-accent mb-2">Université de Technologie de Belfort-Montbéliard (UTBM)</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					Diplômé : Février 2022 | Belfort, France
+				</div>
+			</header>
+
+					<div class="mb-4">
+						<h4 class="font-semibold mb-2">Domaines d'étude principaux :</h4>
+						<ul class="list-disc list-inside space-y-1 text-sm">
+							<li>Ingénierie logicielle & Cycle de vie de développement</li>
+							<li>Cloud Computing & Systèmes distribués</li>
+							<li>Conception & Gestion d'infrastructure</li>
+							<li>Ingénierie des données & Analytique</li>
+							<li>Pratiques DevOps & Automatisation</li>
+							<li>Méthodologies Agiles</li>
+						</ul>
+					</div>
+
+					<div>
+						<h4 class="font-semibold mb-2">Cours pertinents :</h4>
+						<div class="flex flex-wrap gap-2">
+							{["Architecture Système", "Gestion de Base de Données", "Administration Réseau", "Génie Logiciel", "Gestion de Projet", "Structures de Données", "Algorithmes"].map((course) => (
+								<span class="px-2 py-1 bg-bgColor text-xs rounded">{course}</span>
+							))}
+						</div>
+					</div>
+				</div>
+			</article>
+
+		<!-- Bachelor -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2">Bachelor of Science en Ingénierie Logicielle</h3>
+				<div class="text-lg text-accent mb-2">IAI-TOGO</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					Diplômé : 2017 | Lomé, Togo
+				</div>
+			</header>
+
+					<div class="mb-4">
+						<h4 class="font-semibold mb-2">Domaines d'étude principaux :</h4>
+						<ul class="list-disc list-inside space-y-1 text-sm">
+							<li>Principes & Pratiques d'Ingénierie Logicielle</li>
+							<li>Programmation & Développement Logiciel</li>
+							<li>Fondamentaux d'Informatique</li>
+							<li>Mathématiques & Conception Logique</li>
+							<li>Conception & Gestion de Bases de Données</li>
+							<li>Analyse & Conception de Systèmes</li>
+						</ul>
+					</div>
+
+					<div>
+						<h4 class="font-semibold mb-2">Cours pertinents :</h4>
+						<div class="flex flex-wrap gap-2">
+							{["Fondamentaux Programmation", "Développement Logiciel", "Systèmes Base de Données", "Structures de Données", "Principes Informatique", "Mathématiques", "Conception Logique", "Analyse Système"].map((course) => (
+								<span class="px-2 py-1 bg-bgColor text-xs rounded">{course}</span>
+							))}
+						</div>
+			</div>
+		</article>
+	</section>
+</BaseLayout>

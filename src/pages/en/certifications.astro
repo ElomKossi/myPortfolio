@@ -1,0 +1,140 @@
+---
+import BaseLayout from "@/layouts/Base";
+---
+
+<BaseLayout title="Certifications">
+	<section class="mb-8">
+		<h1 class="title">Professional Certifications</h1>
+	</section>
+
+	<!-- Professional Certifications Section -->
+	<section class="space-y-8">
+		<!-- Google Cloud Professional Cloud Architect -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-2xl font-semibold mb-2">Google Cloud Professional Cloud Architect</h3>
+				<div class="text-lg text-accent mb-2">Google Cloud</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					Credentials ID: 109327 | May 2025 - May 2027
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Key Areas of Study:</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Designing and planning a cloud solution architecture</li>
+					<li>Managing and provisioning the cloud solution infrastructure</li>
+					<li>Designing for security and compliance</li>
+					<li>Analyzing and optimizing technical and business processes</li>
+					<li>Managing implementations of cloud architecture</li>
+					<li>Ensuring solution and operations reliability</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Relevant Skills:</h4>
+				<div class="flex flex-wrap gap-2">
+					{["GCP Architecture", "Security", "Networking", "Data Engineering", "Cost Optimization", "Infrastructure Design", "Cloud Migration", "DevOps"].map((skill) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- Kubernetes Certification -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2">Certified Kubernetes Administrator (CKA)</h3>
+				<div class="text-lg text-accent mb-2">Cloud Native Computing Foundation</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					Credentials ID: LF-2v64fmq0gy | March 2024
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Key Areas of Study:</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Kubernetes cluster architecture and installation</li>
+					<li>Workloads and scheduling</li>
+					<li>Services and networking</li>
+					<li>Storage management</li>
+					<li>Troubleshooting and maintenance</li>
+					<li>Security best practices</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Relevant Skills:</h4>
+				<div class="flex flex-wrap gap-2">
+					{["Kubernetes", "Container Orchestration", "Cluster Management", "Pod Scheduling", "Network Policies", "Storage", "Security", "Troubleshooting"].map((skill) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- HashiCorp Terraform Certification -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2">HashiCorp Certified: Terraform Associate (003)</h3>
+				<div class="text-lg text-accent mb-2">HashiCorp</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					August 2023 - August 2025
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Key Areas of Study:</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Understanding Infrastructure as Code (IaC) concepts</li>
+					<li>Understanding Terraform's purpose and capabilities</li>
+					<li>Understanding Terraform basics and workflow</li>
+					<li>Using Terraform outside of core workflow</li>
+					<li>Interacting with Terraform modules</li>
+					<li>Navigating Terraform workflow and state management</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Relevant Skills:</h4>
+				<div class="flex flex-wrap gap-2">
+					{["Terraform", "Infrastructure as Code", "HCL", "State Management", "Modules", "Providers", "Resource Management", "Cloud Automation"].map((skill) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- Google Cloud Certified Cloud Engineer (Expired) -->
+		<article class="border-l-4 border-gray-300 dark:border-gray-600 pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2 text-gray-600 dark:text-gray-400">Google Cloud Certified Cloud Engineer</h3>
+				<div class="text-lg text-gray-500 dark:text-gray-400 mb-2">Google Cloud</div>
+				<div class="text-sm text-gray-500 dark:text-gray-400 mb-4">
+					Credentials ID: 56930 | June 2022 - June 2025 (Expired)
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2 text-gray-600 dark:text-gray-400">Key Areas of Study:</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm text-gray-600 dark:text-gray-400">
+					<li>Setting up a cloud solution environment</li>
+					<li>Planning and configuring a cloud solution</li>
+					<li>Deploying and implementing a cloud solution</li>
+					<li>Ensuring successful operation of a cloud solution</li>
+					<li>Configuring access and security</li>
+					<li>Monitoring and logging operations</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2 text-gray-600 dark:text-gray-400">Relevant Skills:</h4>
+				<div class="flex flex-wrap gap-2">
+					{["GCP Services", "Compute Engine", "Cloud Storage", "VPC Networks", "IAM", "Monitoring", "Logging", "Cloud Operations"].map((skill) => (
+						<span class="px-2 py-1 bg-gray-200 dark:bg-gray-700 text-xs rounded text-gray-600 dark:text-gray-400">{skill}</span>
+					))}
+				</div>
+			</div>
+		</article>
+	</section>
+</BaseLayout>

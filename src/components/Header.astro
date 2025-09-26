@@ -1,5 +1,4 @@
 ---
-import Search from './Search.astro';
 import HeaderLink from "./HeaderLink.astro";
 import { siteConfig, NAV_LINKS } from "../consts";
 import ThemeToggle from "@/components/ThemeToggle";
@@ -17,7 +16,7 @@ function buildNavLink(nav: string, entry: NavEntry): string {
 		return `/${lang}${entry.route}`;
 	}
 
-	return `/${lang}${nav != "home" ? `/${entry.slug}/` : "/"}`;
+	return `/${lang}${nav != "about" ? `/${entry.slug}/` : "/"}`;
 }
 ---
 
@@ -62,25 +61,11 @@ function buildNavLink(nav: string, entry: NavEntry): string {
 					);
 				})
 			}
-			<HeaderLink
-				class="sm:hidden block py-2 sm:py-0"
-				href="/tags"
-				title="tags"
-				aria-current={url.pathname === "tags" ? "page" : false}
-				data-astro-prefetch>{t("tags").text}</HeaderLink
-			>
-			<HeaderLink
-				class="sm:hidden block py-2 sm:py-0"
-				href="/series"
-				title="series"
-				aria-current={url.pathname === "series" ? "page" : false}
-				data-astro-prefetch>{t("series").text}</HeaderLink
-			>
 		</div>
 	</nav>
 
 	<div class="flex gap-2 items-center justify-center">
-		<Search/>
+		<!-- <Search/> -->
 		<SelectLanguage class="sm:mr-2" />
 		<ThemeToggle />
 

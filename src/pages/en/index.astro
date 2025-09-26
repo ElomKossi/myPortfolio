@@ -1,99 +1,87 @@
 ---
 import BaseLayout from "@/layouts/Base";
-import PostPreview from "@/components/blog/PostPreviewB";
-import SocialMediaLinks from "@/components/SocialMediaLinks";
-import {
-	filterByLanguage,
-	getAllPosts,
-	sortMDByDate,
-	sortMDByPinned,
-} from "@/utils";
-import type { CollectionEntry } from "astro:content";
+import SocialMediaLinksWithContact from "@/components/SocialMediaLinksWithContact";
 
-const MAX_POSTS = 10;
-const allPosts = await getAllPosts();
-const allPostsByDate = sortMDByDate(allPosts);
-const allPostsByPinned = sortMDByPinned(allPostsByDate);
-const filteredPostsByLanguage = filterByLanguage(allPostsByPinned, "en").slice(0, MAX_POSTS);
-
-const tech: Array<{ title: string; desc: string; href: string }> = [
-	{
-		title: "Astro",
-		desc: "Build fast websites, faster.",
-		href: "https://astro.build",
-	},
-	{
-		title: "Astro Assets",
-		desc: "Built-in optimized asset support.",
-		href: "https://docs.astro.build/en/guides/assets/",
-	},
-	{
-		title: "Tailwind CSS",
-		desc: "Rapidly build modern websites without ever leaving your HTML.",
-		href: "https://tailwindcss.com",
-	},
-	{
-		title: "Markdown",
-		desc: "Simple and easy-to-use markup language.",
-		href: "https://www.markdownguide.org/",
-	},
-	{
-		title: "MDX",
-		desc: "Markdown for the component era.",
-		href: "https://mdxjs.com/",
-	},
-	{
-		title: "Astro Icon",
-		desc: "An easy to use Icon component for Astro.",
-		href: "https://github.com/natemoo-re/astro-icon#readme",
-	},
-];
 ---
 
-<BaseLayout title="Home">
+<BaseLayout title="About">
 	<section>
-		<h1 class="title">Hello World</h1>
+		<h1 class="text-4xl sm:text-5xl font-bold mb-2">Elom KOSSI</h1>
+		<h2 class="text-2xl font-bold text-accent mb-2">Software Engineer</h2>
+		<p class="text-md text-gray-500 mb-6">Paris, France</p>
 		<p class="mb-4 sm:mb-8">
-			Hey guys! This a theme for Astro. You can use this to as personal
-			blog or portfolio. If you want to know more about how you can
-			customise and make it your own, click on the github icon link below,
-			and it will take you to the repo.
+			Hello! I'm Elom [elɔm], a passionate Software Engineer with 4+ years of experience
+			building cloud infrastructure, implementing MLOps platforms, and working with
+			cutting-edge AI technologies. I find my passion in simplicity and building solutions
+			that make other people's lives easier. Fascinated by automation, the Cloud, and data,
+			I specialize in GCP, Infrastructure as Code, and scalable systems.
 		</p>
-		<div>
-			<span>You can find me on: </span>
-			<SocialMediaLinks />
+		<div class="mb-8 flex items-center gap-4">
+			<SocialMediaLinksWithContact />
+			<a
+				href="/cv.pdf"
+				download="Elom_KOSSI_CV.pdf"
+				class="bg-accent p-1 text-bgColor text-sm font-normal hover:bg-accent/80 transition-colors duration-200 before:content-['['] after:content-[']']"
+			>Resume</a>
 		</div>
 	</section>
 
-	<section class="mt-8 sm:mt-16">
-		<h2 class="title">Posts</h2>
-		<ul class="space-y-4 sm:space-y-2">
-			{
-				filteredPostsByLanguage.map((p) => (
-					<PostPreview post={p as CollectionEntry<"blog">} />
-				))
-			}
-		</ul>
+	<section class="mt-12">
+		<h2 class="title">Core Skills</h2>
+		<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Cloud Architecture</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Designing scalable, resilient cloud solutions and serverless architectures on GCP.</p>
+			</article>
+
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Infrastructure as Code</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Automating infrastructure provisioning with Terraform, Ansible, and GitOps practices.</p>
+			</article>
+
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">CI/CD Automation</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Building robust deployment pipelines and automated testing workflows.</p>
+			</article>
+
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Security & Compliance</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Implementing security best practices and compliance automation frameworks.</p>
+			</article>
+
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Monitoring & Alerts</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Designing observability systems with SLI/SLO monitoring and intelligent alerting.</p>
+			</article>
+
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">LLM Infrastructure</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Building AI/ML platforms with vector databases and model serving infrastructure.</p>
+			</article>
+		</div>
 	</section>
 
-	<section class="mt-16">
-		<h2 class="title">Technologies</h2>
-		<ul class="space-y-4 sm:space-y-2">
-			{
-				tech.map(({ href, title, desc }) => (
-					<li>
-						<a
-							href={href}
-							target="_blank"
-							rel="noopener noreferrer"
-							class="cody-link inline-block"
-						>
-							{title}
-						</a>
-						: <p class="inline-block sm:mt-2">{desc}</p>
-					</li>
-				))
-			}
+	<section class="mt-10">
+		<h2 class="title">Interests</h2>
+		<ul class="space-y-2 mt-4 text-sm">
+			<li>• Passionate about cloud architecture and automation innovation</li>
+			<li>• Enthusiast for street workout, biking, and indoor climbing</li>
+			<li>• Active in photography and culinary experimentation</li>
+			<li>• Avid traveler seeking thrill-seeking adventures</li>
+			<li>• Gaming enthusiast exploring platform and video games</li>
+			<li>• Dedicated reader across various genres and topics</li>
 		</ul>
 	</section>
 </BaseLayout>

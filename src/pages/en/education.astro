@@ -1,0 +1,76 @@
+---
+import BaseLayout from "@/layouts/Base";
+---
+
+<BaseLayout title="Education">
+	<section class="mb-8">
+		<h1 class="title">Education</h1>
+	</section>
+
+	<!-- Education Section -->
+	<section class="space-y-8">
+		<!-- Master's Degree -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-2xl font-semibold mb-2">Master's Degree in Computer Science</h3>
+				<div class="text-lg text-accent mb-2">University of Technology Belfort-Montbéliard (UTBM)</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+   					Graduated: February 2022 | Belfort, France
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Key Areas of Study:</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Software Engineering & Development Life Cycle</li>
+					<li>Cloud Computing & Distributed Systems</li>
+					<li>Infrastructure Design & Management</li>
+					<li>Data Engineering & Analytics</li>
+					<li>DevOps Practices & Automation</li>
+					<li>Agile Methodologies</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Relevant Coursework:</h4>
+				<div class="flex flex-wrap gap-2">
+					{["System Architecture", "Database Management", "Network Administration", "Software Engineering", "Project Management", "Data Structures", "Algorithms"].map((course) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{course}</span>
+					))}
+				</div>
+			</div>
+		</article>
+
+		<!-- Bachelor's Degree -->
+		<article class="border-l-4 border-accent pl-6">
+			<header class="mb-4">
+				<h3 class="text-xl font-semibold mb-2">Bachelor of Science in Software Engineering</h3>
+				<div class="text-lg text-accent mb-2">IAI-TOGO</div>
+				<div class="text-sm text-gray-600 dark:text-gray-300 mb-4">
+					Graduated: 2017 | Lomé, Togo
+				</div>
+			</header>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Key Areas of Study:</h4>
+				<ul class="list-disc list-inside space-y-1 text-sm">
+					<li>Software Engineering Principles & Practices</li>
+					<li>Programming & Software Development</li>
+					<li>Computer Science Fundamentals</li>
+					<li>Mathematics & Logic Design</li>
+					<li>Database Design & Management</li>
+					<li>System Analysis & Design</li>
+				</ul>
+			</div>
+
+			<div class="mb-4">
+				<h4 class="font-semibold mb-2">Relevant Coursework:</h4>
+				<div class="flex flex-wrap gap-2">
+					{["Programming Fundamentals", "Software Development", "Database Systems", "Data Structures", "Computer Science Principles", "Mathematics", "Logic Design", "System Analysis"].map((course) => (
+						<span class="px-2 py-1 bg-bgColor text-xs rounded">{course}</span>
+					))}
+				</div>
+			</div>
+		</article>
+	</section>
+</BaseLayout>

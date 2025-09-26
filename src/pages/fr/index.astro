@@ -1,0 +1,83 @@
+---
+import BaseLayout from "@/layouts/Base";
+import SocialMediaLinksWithContact from "@/components/SocialMediaLinksWithContact";
+
+---
+
+<BaseLayout title="À propos">
+	<section>
+		<h1 class="text-4xl sm:text-5xl font-bold mb-2">Elom KOSSI</h1>
+		<h2 class="text-2xl font-bold text-accent mb-2">Ingénieur Logiciel</h2>
+		<p class="text-md text-gray-500 mb-6">Paris, France</p>
+		<p class="mb-4 sm:mb-8">
+			Salut ! Je suis Elom [elɔm], un Ingénieur Logiciel passionné avec plus de 4 ans
+			d'expérience dans la construction d'infrastructures cloud, l'implémentation de
+			plateformes MLOps, et le travail avec des technologies IA de pointe. Je trouve ma passion
+			dans la simplicité et la création de solutions qui facilitent la vie des autres.
+			Fasciné par l'automatisation, le Cloud et les données, je me spécialise en GCP,
+			Infrastructure as Code et les systèmes évolutifs.
+		</p>
+		<div class="mb-8 flex items-center gap-4">
+			<SocialMediaLinksWithContact />
+			<a
+				href="/cv.pdf"
+				download="Elom_KOSSI_CV.pdf"
+				class="bg-accent p-1 text-bgColor text-sm font-normal hover:bg-accent/80 transition-colors duration-200 before:content-['['] after:content-[']']"
+			>CV</a>
+		</div>
+	</section>
+
+	<section class="mt-12">
+		<h2 class="title">Compétences Clés</h2>
+		<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6">
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Architecture Cloud</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Conception de solutions cloud évolutives et résilientes et architectures serverless sur GCP et AWS.</p>
+			</article>
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Infrastructure as Code</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Automatisation du provisioning d'infrastructure avec Terraform, Ansible, et pratiques GitOps.</p>
+			</article>
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Automatisation CI/CD</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Construction de pipelines de déploiement robustes et workflows de tests automatisés.</p>
+			</article>
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Sécurité & Conformité</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Implémentation de bonnes pratiques de sécurité et frameworks d'automatisation de conformité.</p>
+			</article>
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Monitoring & Alertes</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Conception de systèmes d'observabilité avec monitoring SLI/SLO et alertes intelligentes.</p>
+			</article>
+			<article class="border-l-4 border-accent pl-6">
+				<header class="mb-2">
+					<h3 class="text-base font-semibold mb-1">Infrastructure LLM</h3>
+				</header>
+				<p class="text-xs text-gray-600 dark:text-gray-300">Construction de plateformes IA/ML avec bases de données vectorielles et infrastructure de serving de modèles.</p>
+			</article>
+		</div>
+	</section>
+
+	<section class="mt-10">
+		<h2 class="title">Intérêts</h2>
+		<ul class="space-y-2 mt-4 text-sm">
+			<li>• Passionné par l'architecture cloud et l'innovation en automatisation</li>
+			<li>• Amateur de street workout, cyclisme et escalade</li>
+			<li>• Actif en photographie et expérimentation culinaire</li>
+			<li>• Voyageur passionné recherchant des aventures à sensations</li>
+			<li>• Passionné de gaming explorant jeux de plateforme et jeux vidéo</li>
+			<li>• Lecteur assidu dans divers genres et sujets</li>
+		</ul>
+	</section>
+</BaseLayout>
