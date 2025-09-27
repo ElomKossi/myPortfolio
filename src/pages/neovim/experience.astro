@@ -1,0 +1,72 @@
+---
+import NeovimLayout from '@/layouts/NeovimLayout.astro';
+---
+
+<NeovimLayout title="Experience" description="Professional Experience - Elom Kossi">
+	<div class="space-y-6">
+		<!-- File content -->
+		<div class="bg-gray-800 rounded-lg p-6 border border-gray-600 space-y-4">
+			<div class="flex">
+				<div class="text-gray-500 text-right pr-4 select-none text-sm leading-relaxed min-w-[40px]">
+					{Array.from({length: 60}, (_, i) => (
+						<div>{i + 1}</div>
+					))}
+				</div>
+
+				<div class="flex-1 text-sm leading-relaxed">
+					<div><span class="text-gray-400">// Professional experience and career progression</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">struct</span> <span class="text-yellow-400">Experience</span> <span class="text-white">{</span></div>
+					<div>    <span class="text-cyan-400">position</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">company</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">period</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">technologies</span><span class="text-white">:</span> <span class="text-green-400">Vec&lt;String&gt;</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">achievements</span><span class="text-white">:</span> <span class="text-green-400">Vec&lt;String&gt;</span><span class="text-white">,</span></div>
+					<div><span class="text-white">}</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">fn</span> <span class="text-yellow-400">main</span><span class="text-white">() {</span></div>
+					<div>    <span class="text-purple-400">let</span> <span class="text-cyan-400">experiences</span> <span class="text-white">=</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>        <span class="text-yellow-400">Experience</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">position</span><span class="text-white">:</span> <span class="text-green-400">"Senior Software Engineer"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">company</span><span class="text-white">:</span> <span class="text-green-400">"TechCorp"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">"Paris, France"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">period</span><span class="text-white">:</span> <span class="text-green-400">"2022 - Present"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">technologies</span><span class="text-white">:</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>                <span class="text-green-400">"Rust"</span><span class="text-white">.to_string(),</span> <span class="text-green-400">"TypeScript"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"React"</span><span class="text-white">.to_string(),</span> <span class="text-green-400">"AWS"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"Docker"</span><span class="text-white">.to_string(),</span> <span class="text-green-400">"Kubernetes"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-white">],</span></div>
+					<div>            <span class="text-cyan-400">achievements</span><span class="text-white">:</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>                <span class="text-green-400">"Led development of microservices architecture"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"Improved system performance by 40%"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"Mentored 3 junior developers"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-white">],</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>        <span class="text-yellow-400">Experience</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">position</span><span class="text-white">:</span> <span class="text-green-400">"Full Stack Developer"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">company</span><span class="text-white">:</span> <span class="text-green-400">"StartupXYZ"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">"Remote"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">period</span><span class="text-white">:</span> <span class="text-green-400">"2020 - 2022"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">technologies</span><span class="text-white">:</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>                <span class="text-green-400">"JavaScript"</span><span class="text-white">.to_string(),</span> <span class="text-green-400">"Node.js"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"React"</span><span class="text-white">.to_string(),</span> <span class="text-green-400">"PostgreSQL"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"Firebase"</span><span class="text-white">.to_string(),</span> <span class="text-green-400">"GCP"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-white">],</span></div>
+					<div>            <span class="text-cyan-400">achievements</span><span class="text-white">:</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>                <span class="text-green-400">"Built complete web application from scratch"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"Implemented CI/CD pipeline"</span><span class="text-white">.to_string(),</span></div>
+					<div>                <span class="text-green-400">"Reduced deployment time by 60%"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-white">],</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>    <span class="text-white">];</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-purple-400">for</span> <span class="text-cyan-400">exp</span> <span class="text-purple-400">in</span> <span class="text-cyan-400">experiences</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"{} at {} ({})"</span><span class="text-white">,</span> <span class="text-cyan-400">exp</span><span class="text-white">.</span><span class="text-cyan-400">position</span><span class="text-white">,</span> <span class="text-cyan-400">exp</span><span class="text-white">.</span><span class="text-cyan-400">company</span><span class="text-white">,</span> <span class="text-cyan-400">exp</span><span class="text-white">.</span><span class="text-cyan-400">period</span><span class="text-white">);</span></div>
+					<div>    <span class="text-white">}</span></div>
+					<div><span class="text-white">}</span></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</NeovimLayout>

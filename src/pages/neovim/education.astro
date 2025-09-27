@@ -1,0 +1,48 @@
+---
+import NeovimLayout from '@/layouts/NeovimLayout.astro';
+---
+
+<NeovimLayout title="Education" description="Academic Background - Elom Kossi">
+	<div class="space-y-6">
+		<!-- File content -->
+		<div class="bg-gray-800 rounded-lg p-6 border border-gray-600 space-y-4">
+			<div class="flex">
+				<div class="text-gray-500 text-right pr-4 select-none text-sm leading-relaxed min-w-[40px]">
+					{Array.from({length: 25}, (_, i) => (
+						<div>{i + 1}</div>
+					))}
+				</div>
+
+				<div class="flex-1 text-sm leading-relaxed">
+					<div><span class="text-gray-400">// Academic background and professional development</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">struct</span> <span class="text-yellow-400">Education</span> <span class="text-white">{</span></div>
+					<div>    <span class="text-cyan-400">degree</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">institution</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">period</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">specialization</span><span class="text-white">:</span> <span class="text-green-400">Vec&lt;String&gt;</span><span class="text-white">,</span></div>
+					<div><span class="text-white">}</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">fn</span> <span class="text-yellow-400">main</span><span class="text-white">() {</span></div>
+					<div>    <span class="text-purple-400">let</span> <span class="text-cyan-400">education</span> <span class="text-white">=</span> <span class="text-yellow-400">Education</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-cyan-400">degree</span><span class="text-white">:</span> <span class="text-green-400">"Master's in Computer Science"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">institution</span><span class="text-white">:</span> <span class="text-green-400">"Université des Antilles"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">"Martinique, France"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">period</span><span class="text-white">:</span> <span class="text-green-400">"2020 - 2022"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">specialization</span><span class="text-white">:</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>            <span class="text-green-400">"Software Engineering"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-green-400">"Cloud Computing"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-green-400">"Distributed Systems"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-green-400">"Machine Learning"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-white">],</span></div>
+					<div>    <span class="text-white">};</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-gray-400">// Print education details</span></div>
+					<div>    <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"{`{:#?}`}"</span><span class="text-white">,</span> <span class="text-cyan-400">education</span><span class="text-white">);</span></div>
+					<div><span class="text-white">}</span></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</NeovimLayout>

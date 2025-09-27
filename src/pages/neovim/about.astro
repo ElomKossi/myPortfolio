@@ -1,0 +1,47 @@
+---
+import NeovimLayout from '@/layouts/NeovimLayout.astro';
+---
+
+<NeovimLayout title="About" description="About Elom Kossi - Software Engineer">
+	<div class="space-y-6">
+		<!-- File content -->
+		<div class="bg-gray-800 rounded-lg p-6 border border-gray-600 space-y-4">
+			<div class="flex">
+				<div class="text-gray-500 text-right pr-4 select-none text-sm leading-relaxed min-w-[40px]">
+					{Array.from({length: 25}, (_, i) => (
+						<div>{i + 1}</div>
+					))}
+				</div>
+
+				<div class="flex-1 text-sm leading-relaxed">
+					<div><span class="text-gray-400">// About me - Personal & professional journey</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">impl</span> <span class="text-yellow-400">Developer</span> <span class="text-white">{</span></div>
+					<div>    <span class="text-purple-400">fn</span> <span class="text-yellow-400">about</span><span class="text-white">(&amp;</span><span class="text-purple-400">self</span><span class="text-white">) -&gt;</span> <span class="text-green-400">String</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-green-400">format!</span><span class="text-white">(</span></div>
+					<div>            <span class="text-green-400">"I'm a passionate software engineer with {} years of experience</span></div>
+					<div>            <span class="text-green-400">building scalable applications and distributed systems.</span></div>
+					<div>&nbsp;</div>
+					<div>            <span class="text-green-400">I love working with modern technologies like Rust, TypeScript,</span></div>
+					<div>            <span class="text-green-400">and cloud platforms. When I'm not coding, you'll find me</span></div>
+					<div>            <span class="text-green-400">contributing to open source projects or exploring new</span></div>
+					<div>            <span class="text-green-400">technologies.</span></div>
+					<div>&nbsp;</div>
+					<div>            <span class="text-green-400">My expertise spans full-stack development, DevOps,</span></div>
+					<div>            <span class="text-green-400">and system architecture. I believe in writing clean,</span></div>
+					<div>            <span class="text-green-400">maintainable code and building user-focused solutions."</span><span class="text-white">,</span></div>
+					<div>            <span class="text-cyan-400">self</span><span class="text-white">.</span><span class="text-yellow-400">years_experience</span><span class="text-white">()</span></div>
+					<div>        <span class="text-white">)</span></div>
+					<div>    <span class="text-white">}</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-purple-400">fn</span> <span class="text-yellow-400">years_experience</span><span class="text-white">(&amp;</span><span class="text-purple-400">self</span><span class="text-white">) -&gt;</span> <span class="text-green-400">u8</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-purple-400">let</span> <span class="text-cyan-400">start_year</span> <span class="text-white">=</span> <span class="text-orange-400">2020</span><span class="text-white">;</span></div>
+					<div>        <span class="text-purple-400">let</span> <span class="text-cyan-400">current_year</span> <span class="text-white">=</span> <span class="text-orange-400">2024</span><span class="text-white">;</span></div>
+					<div>        <span class="text-cyan-400">current_year</span> <span class="text-white">-</span> <span class="text-cyan-400">start_year</span></div>
+					<div>    <span class="text-white">}</span></div>
+					<div><span class="text-white">}</span></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</NeovimLayout>

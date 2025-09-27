@@ -1,0 +1,67 @@
+---
+import NeovimLayout from '@/layouts/NeovimLayout.astro';
+---
+
+<NeovimLayout title="Skills" description="Technical Skills - Elom Kossi">
+	<div class="space-y-6">
+		<!-- File content -->
+		<div class="bg-gray-800 rounded-lg p-6 border border-gray-600 space-y-4">
+			<div class="flex">
+				<div class="text-gray-500 text-right pr-4 select-none text-sm leading-relaxed min-w-[40px]">
+					{Array.from({length: 50}, (_, i) => (
+						<div>{i + 1}</div>
+					))}
+				</div>
+
+				<div class="flex-1 text-sm leading-relaxed">
+					<div><span class="text-gray-400">// Technical skills and expertise</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">use</span> <span class="text-cyan-400">std</span><span class="text-white">::</span><span class="text-cyan-400">collections</span><span class="text-white">::</span><span class="text-cyan-400">HashMap</span><span class="text-white">;</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">enum</span> <span class="text-yellow-400">SkillLevel</span> <span class="text-white">{</span></div>
+					<div>    <span class="text-cyan-400">Expert</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">Advanced</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">Intermediate</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">Beginner</span><span class="text-white">,</span></div>
+					<div><span class="text-white">}</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">fn</span> <span class="text-yellow-400">main</span><span class="text-white">() {</span></div>
+					<div>    <span class="text-purple-400">let</span> <span class="text-purple-400">mut</span> <span class="text-cyan-400">skills</span> <span class="text-white">=</span> <span class="text-yellow-400">HashMap</span><span class="text-white">::</span><span class="text-yellow-400">new</span><span class="text-white">();</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-gray-400">// Programming Languages</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Rust"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"TypeScript"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Expert</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"JavaScript"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Expert</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Python"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Java"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Intermediate</span><span class="text-white">);</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-gray-400">// Frontend Technologies</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"React"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Expert</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Next.js"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Astro"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"TailwindCSS"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Expert</span><span class="text-white">);</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-gray-400">// Backend & Infrastructure</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Node.js"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Expert</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Express.js"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"PostgreSQL"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"MongoDB"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-gray-400">// Cloud & DevOps</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"AWS"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Docker"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Kubernetes"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Intermediate</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Firebase"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-gray-400">// Tools & Other</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Git"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Expert</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Neovim"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Expert</span><span class="text-white">);</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">insert</span><span class="text-white">(</span><span class="text-green-400">"Linux"</span><span class="text-white">,</span> <span class="text-cyan-400">SkillLevel</span><span class="text-white">::</span><span class="text-cyan-400">Advanced</span><span class="text-white">);</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"Skills loaded: {} technologies"</span><span class="text-white">,</span> <span class="text-cyan-400">skills</span><span class="text-white">.</span><span class="text-yellow-400">len</span><span class="text-white">());</span></div>
+					<div><span class="text-white">}</span></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</NeovimLayout>

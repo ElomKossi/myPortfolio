@@ -3,6 +3,7 @@ import HeaderLink from "./HeaderLink.astro";
 import { siteConfig, NAV_LINKS } from "../consts";
 import ThemeToggle from "@/components/ThemeToggle";
 import SelectLanguage from "@/components/SelectLanguage";
+import VimModeButton from "./VimModeButton.astro";
 import { getLangFromUrl } from "@/utils";
 import { useNavTranslations } from "src/utils/i18n";
 import type { NavEntry } from "@/i18n/nav";
@@ -66,6 +67,7 @@ function buildNavLink(nav: string, entry: NavEntry): string {
 
 	<div class="flex gap-2 items-center justify-center">
 		<!-- <Search/> -->
+		<VimModeButton />
 		<SelectLanguage class="sm:mr-2" />
 		<ThemeToggle />
 

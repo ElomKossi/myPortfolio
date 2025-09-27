@@ -1,0 +1,65 @@
+---
+import NeovimLayout from '@/layouts/NeovimLayout.astro';
+---
+
+<NeovimLayout title="Portfolio" description="Elom Kossi - Software Engineer Portfolio in Neovim">
+	<div class="space-y-6">
+		<!-- File content -->
+		<div class="bg-gray-800 rounded-lg p-6 border border-gray-600 space-y-4">
+			<div class="flex">
+				<div class="text-gray-500 text-right pr-4 select-none text-sm leading-relaxed min-w-[40px]">
+					{Array.from({length: 30}, (_, i) => (
+						<div>{i + 1}</div>
+					))}
+				</div>
+
+				<div class="flex-1 text-sm leading-relaxed">
+					<div><span class="text-gray-400">// Elom Kossi - Software Engineer Portfolio</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">use</span> <span class="text-cyan-400">std</span><span class="text-white">::</span><span class="text-cyan-400">collections</span><span class="text-white">::</span><span class="text-cyan-400">HashMap</span><span class="text-white">;</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">struct</span> <span class="text-yellow-400">Developer</span> <span class="text-white">{</span></div>
+					<div>    <span class="text-cyan-400">name</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">title</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">skills</span><span class="text-white">:</span> <span class="text-green-400">Vec&lt;String&gt;</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">contact</span><span class="text-white">:</span> <span class="text-green-400">HashMap&lt;String, String&gt;</span><span class="text-white">,</span></div>
+					<div><span class="text-white">}</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">fn</span> <span class="text-yellow-400">main</span><span class="text-white">() {</span></div>
+					<div>    <span class="text-purple-400">let</span> <span class="text-cyan-400">developer</span> <span class="text-white">=</span> <span class="text-yellow-400">Developer</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-cyan-400">name</span><span class="text-white">:</span> <span class="text-green-400">"Elom Kossi"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">title</span><span class="text-white">:</span> <span class="text-green-400">"Software Engineer"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">"France"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">skills</span><span class="text-white">:</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>            <span class="text-green-400">"Rust"</span><span class="text-white">,</span> <span class="text-green-400">"TypeScript"</span><span class="text-white">,</span> <span class="text-green-400">"React"</span><span class="text-white">,</span> <span class="text-green-400">"Node.js"</span><span class="text-white">,</span></div>
+					<div>            <span class="text-green-400">"Python"</span><span class="text-white">,</span> <span class="text-green-400">"Docker"</span><span class="text-white">,</span> <span class="text-green-400">"AWS"</span><span class="text-white">,</span> <span class="text-green-400">"Firebase"</span></div>
+					<div>        <span class="text-white">],</span></div>
+					<div>        <span class="text-cyan-400">contact</span><span class="text-white">:</span> <span class="text-yellow-400">HashMap</span><span class="text-white">::</span><span class="text-yellow-400">from</span><span class="text-white">([</span></div>
+					<div>            <span class="text-white">(</span><span class="text-green-400">"email"</span><span class="text-white">,</span> <span class="text-green-400">"contact@elomkossi.dev"</span><span class="text-white">),</span></div>
+					<div>            <span class="text-white">(</span><span class="text-green-400">"github"</span><span class="text-white">,</span> <span class="text-green-400">"github.com/elomkossi"</span><span class="text-white">),</span></div>
+					<div>            <span class="text-white">(</span><span class="text-green-400">"linkedin"</span><span class="text-white">,</span> <span class="text-green-400">"linkedin.com/in/elomkossi"</span><span class="text-white">),</span></div>
+					<div>        <span class="text-white">]),</span></div>
+					<div>    <span class="text-white">};</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-gray-400">// Welcome to my portfolio!</span></div>
+					<div>    <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"Welcome to {}'s portfolio!"</span><span class="text-white">,</span> <span class="text-cyan-400">developer</span><span class="text-white">.</span><span class="text-cyan-400">name</span><span class="text-white">);</span></div>
+					<div><span class="text-white">}</span></div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Navigation help -->
+		<div class="bg-gray-800 rounded-lg p-4 border border-gray-600">
+			<div class="text-gray-400 text-sm">
+				<div class="mb-2"><span class="text-yellow-400">// Navigation:</span></div>
+				<div><span class="text-green-400">:e skills</span> - View technical skills</div>
+				<div><span class="text-green-400">:e experience</span> - Professional experience</div>
+				<div><span class="text-green-400">:e education</span> - Academic background</div>
+				<div><span class="text-green-400">:e certifications</span> - Certifications & achievements</div>
+				<div><span class="text-green-400">:e contact</span> - Contact information</div>
+				<div><span class="text-green-400">:help</span> - Show help</div>
+			</div>
+		</div>
+	</div>
+</NeovimLayout>

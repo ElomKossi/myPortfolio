@@ -1,0 +1,86 @@
+---
+import NeovimLayout from '@/layouts/NeovimLayout.astro';
+---
+
+<NeovimLayout title="Help" description="Help & Navigation - Neovim Portfolio">
+	<div class="space-y-6">
+		<!-- File content -->
+		<div class="bg-gray-800 rounded-lg p-6 border border-gray-600 space-y-4">
+			<div class="flex">
+				<div class="text-gray-500 text-right pr-4 select-none text-sm leading-relaxed min-w-[40px]">
+					{Array.from({length: 40}, (_, i) => (
+						<div>{i + 1}</div>
+					))}
+				</div>
+
+				<div class="flex-1 text-sm leading-relaxed">
+					<div><span class="text-gray-400">// Neovim Portfolio Help Guide</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">struct</span> <span class="text-yellow-400">HelpCommand</span> <span class="text-white">{</span></div>
+					<div>    <span class="text-cyan-400">command</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">description</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">url</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div><span class="text-white">}</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">fn</span> <span class="text-yellow-400">main</span><span class="text-white">() {</span></div>
+					<div>    <span class="text-purple-400">let</span> <span class="text-cyan-400">commands</span> <span class="text-white">=</span> <span class="text-yellow-400">vec!</span><span class="text-white">[</span></div>
+					<div>        <span class="text-yellow-400">HelpCommand</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">command</span><span class="text-white">:</span> <span class="text-green-400">":e about"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">description</span><span class="text-white">:</span> <span class="text-green-400">"About me and my journey"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">url</span><span class="text-white">:</span> <span class="text-green-400">"/neovim/about"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>        <span class="text-yellow-400">HelpCommand</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">command</span><span class="text-white">:</span> <span class="text-green-400">":e skills"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">description</span><span class="text-white">:</span> <span class="text-green-400">"Technical skills and expertise"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">url</span><span class="text-white">:</span> <span class="text-green-400">"/neovim/skills"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>        <span class="text-yellow-400">HelpCommand</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">command</span><span class="text-white">:</span> <span class="text-green-400">":e experience"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">description</span><span class="text-white">:</span> <span class="text-green-400">"Professional work experience"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">url</span><span class="text-white">:</span> <span class="text-green-400">"/neovim/experience"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>        <span class="text-yellow-400">HelpCommand</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">command</span><span class="text-white">:</span> <span class="text-green-400">":e education"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">description</span><span class="text-white">:</span> <span class="text-green-400">"Academic background"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">url</span><span class="text-white">:</span> <span class="text-green-400">"/neovim/education"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>        <span class="text-yellow-400">HelpCommand</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">command</span><span class="text-white">:</span> <span class="text-green-400">":e certifications"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">description</span><span class="text-white">:</span> <span class="text-green-400">"Professional certifications"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">url</span><span class="text-white">:</span> <span class="text-green-400">"/neovim/certifications"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>        <span class="text-yellow-400">HelpCommand</span> <span class="text-white">{</span></div>
+					<div>            <span class="text-cyan-400">command</span><span class="text-white">:</span> <span class="text-green-400">":e contact"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">description</span><span class="text-white">:</span> <span class="text-green-400">"Contact information"</span><span class="text-white">.to_string(),</span></div>
+					<div>            <span class="text-cyan-400">url</span><span class="text-white">:</span> <span class="text-green-400">"/neovim/contact"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-white">},</span></div>
+					<div>    <span class="text-white">];</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"=== NEOVIM PORTFOLIO HELP ==="</span><span class="text-white">);</span></div>
+					<div>    <span class="text-purple-400">for</span> <span class="text-cyan-400">cmd</span> <span class="text-purple-400">in</span> <span class="text-cyan-400">commands</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"{} - {}"</span><span class="text-white">,</span> <span class="text-cyan-400">cmd</span><span class="text-white">.</span><span class="text-cyan-400">command</span><span class="text-white">,</span> <span class="text-cyan-400">cmd</span><span class="text-white">.</span><span class="text-cyan-400">description</span><span class="text-white">);</span></div>
+					<div>    <span class="text-white">}</span></div>
+					<div><span class="text-white">}</span></div>
+				</div>
+			</div>
+		</div>
+
+		<!-- Quick links -->
+		<div class="bg-gray-800 rounded-lg p-4 border border-gray-600">
+			<div class="text-gray-400 text-sm space-y-2">
+				<div class="text-yellow-400 mb-4">Quick Navigation:</div>
+				<div class="grid grid-cols-2 gap-4">
+					<a href="/neovim/about" class="text-green-400 hover:text-green-300">→ About</a>
+					<a href="/neovim/skills" class="text-green-400 hover:text-green-300">→ Skills</a>
+					<a href="/neovim/experience" class="text-green-400 hover:text-green-300">→ Experience</a>
+					<a href="/neovim/education" class="text-green-400 hover:text-green-300">→ Education</a>
+					<a href="/neovim/certifications" class="text-green-400 hover:text-green-300">→ Certifications</a>
+					<a href="/neovim/contact" class="text-green-400 hover:text-green-300">→ Contact</a>
+				</div>
+				<div class="mt-4 pt-4 border-t border-gray-600">
+					<a href="/en" class="text-blue-400 hover:text-blue-300">← Return to normal portfolio</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</NeovimLayout>

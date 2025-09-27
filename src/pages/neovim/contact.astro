@@ -1,0 +1,52 @@
+---
+import NeovimLayout from '@/layouts/NeovimLayout.astro';
+---
+
+<NeovimLayout title="Contact" description="Contact Information - Elom Kossi">
+	<div class="space-y-6">
+		<!-- File content -->
+		<div class="bg-gray-800 rounded-lg p-6 border border-gray-600 space-y-4">
+			<div class="flex">
+				<div class="text-gray-500 text-right pr-4 select-none text-sm leading-relaxed min-w-[40px]">
+					{Array.from({length: 30}, (_, i) => (
+						<div>{i + 1}</div>
+					))}
+				</div>
+
+				<div class="flex-1 text-sm leading-relaxed">
+					<div><span class="text-gray-400">// Contact information and social links</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">use</span> <span class="text-cyan-400">std</span><span class="text-white">::</span><span class="text-cyan-400">collections</span><span class="text-white">::</span><span class="text-cyan-400">HashMap</span><span class="text-white">;</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">struct</span> <span class="text-yellow-400">ContactInfo</span> <span class="text-white">{</span></div>
+					<div>    <span class="text-cyan-400">email</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">phone</span><span class="text-white">:</span> <span class="text-green-400">Option&lt;String&gt;</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">String</span><span class="text-white">,</span></div>
+					<div>    <span class="text-cyan-400">social_links</span><span class="text-white">:</span> <span class="text-green-400">HashMap&lt;String, String&gt;</span><span class="text-white">,</span></div>
+					<div><span class="text-white">}</span></div>
+					<div>&nbsp;</div>
+					<div><span class="text-purple-400">fn</span> <span class="text-yellow-400">main</span><span class="text-white">() {</span></div>
+					<div>    <span class="text-purple-400">let</span> <span class="text-cyan-400">contact</span> <span class="text-white">=</span> <span class="text-yellow-400">ContactInfo</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-cyan-400">email</span><span class="text-white">:</span> <span class="text-green-400">"contact@elomkossi.dev"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">phone</span><span class="text-white">:</span> <span class="text-yellow-400">Some</span><span class="text-white">(</span><span class="text-green-400">"+33 X XX XX XX XX"</span><span class="text-white">.to_string()),</span></div>
+					<div>        <span class="text-cyan-400">location</span><span class="text-white">:</span> <span class="text-green-400">"France"</span><span class="text-white">.to_string(),</span></div>
+					<div>        <span class="text-cyan-400">social_links</span><span class="text-white">:</span> <span class="text-yellow-400">HashMap</span><span class="text-white">::</span><span class="text-yellow-400">from</span><span class="text-white">([</span></div>
+					<div>            <span class="text-white">(</span><span class="text-green-400">"github"</span><span class="text-white">,</span> <span class="text-green-400">"https://github.com/elomkossi"</span><span class="text-white">),</span></div>
+					<div>            <span class="text-white">(</span><span class="text-green-400">"linkedin"</span><span class="text-white">,</span> <span class="text-green-400">"https://linkedin.com/in/elomkossi"</span><span class="text-white">),</span></div>
+					<div>            <span class="text-white">(</span><span class="text-green-400">"twitter"</span><span class="text-white">,</span> <span class="text-green-400">"https://twitter.com/elomkossi"</span><span class="text-white">),</span></div>
+					<div>            <span class="text-white">(</span><span class="text-green-400">"website"</span><span class="text-white">,</span> <span class="text-green-400">"https://elomkossi.dev"</span><span class="text-white">),</span></div>
+					<div>        <span class="text-white">]),</span></div>
+					<div>    <span class="text-white">};</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"📧 Email: {}"</span><span class="text-white">,</span> <span class="text-cyan-400">contact</span><span class="text-white">.</span><span class="text-cyan-400">email</span><span class="text-white">);</span></div>
+					<div>    <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"📍 Location: {}"</span><span class="text-white">,</span> <span class="text-cyan-400">contact</span><span class="text-white">.</span><span class="text-cyan-400">location</span><span class="text-white">);</span></div>
+					<div>&nbsp;</div>
+					<div>    <span class="text-purple-400">for</span> <span class="text-white">(</span><span class="text-cyan-400">platform</span><span class="text-white">,</span> <span class="text-cyan-400">url</span><span class="text-white">)</span> <span class="text-purple-400">in</span> <span class="text-cyan-400">contact</span><span class="text-white">.</span><span class="text-cyan-400">social_links</span> <span class="text-white">{</span></div>
+					<div>        <span class="text-yellow-400">println!</span><span class="text-white">(</span><span class="text-green-400">"🔗 {}: {}"</span><span class="text-white">,</span> <span class="text-cyan-400">platform</span><span class="text-white">,</span> <span class="text-cyan-400">url</span><span class="text-white">);</span></div>
+					<div>    <span class="text-white">}</span></div>
+					<div><span class="text-white">}</span></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</NeovimLayout>
